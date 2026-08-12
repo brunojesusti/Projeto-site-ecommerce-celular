@@ -1,0 +1,44 @@
+nav {
+    background-color: slategrey;
+    display: flex;
+    justify-content: space-between;
+
+}
+input{
+    height: 30px;
+    width: 200px;
+}
+
+img  {
+    margin: 15px;
+    width: 150px;
+   height: 100px;
+}
+button {
+    height: 30px;
+}
+body { 
+    margin: 0px;
+    padding: 0px;
+}
+
+.produto{
+    width: 400px;
+    height: 200px;
+    background-color: black;
+    border-radius: 20px;
+    gap: 20px;
+}
+
+#imgproduto{
+    width: 40%;
+}
+
+button{
+    background-color: red;
+}
+
+.master{
+    display: flex;
+    justify-content: space-between;
+}
